@@ -12,7 +12,7 @@
   <body>
     <!-- AQUI ENTRAM AS ETAPAS 1 A 7 -->
     <!-- ΕΤΑΡΑ 1: NAVBAR -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
       <div class="container">
         <a class="navbar-brand" href="#">CodeStart</a>
         <button
@@ -53,7 +53,7 @@
           />
           <!-- Overlay: escurece a imagem para destacar o texto -->
           <div
-            class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-none d-md-block"
+            class="position-absolute top-0 start-0 w-100 h-100 bg-primary bg-opacity-25 d-none d-md-block"
           ></div>
           <div class="carousel-caption d-none d-md-block">
             <h5>Aprenda a programar do zero</h5>
@@ -68,7 +68,7 @@
           />
           <!-- Overlay -->
           <div
-            class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-none d-md-block"
+            class="position-absolute top-0 start-0 w-100 h-100 bg-primary bg-opacity-75 d-none d-md-block"
           ></div>
           <div class="carousel-caption d-none d-md-block">
             <h5>Professores com experiência de mercado</h5>
@@ -84,7 +84,7 @@ código na tela"
           />
           <!-- Overlay -->
           <div
-            class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50 d-none d-md-block"
+            class="position-absolute top-0 start-0 w-100 h-100 bg-primary bg-opacity-10 d-none d-md-block"
           ></div>
           <div class="carousel-caption d-none d-md-block">
             <h5>Construa projetos reais</h5>
@@ -115,7 +115,7 @@ código na tela"
       <h2 class="text-center mb-4">Nossos Cursos</h2>
       <!-- Linha 1 -->
       <div class="row mb-4">
-        <div class="col-md-4">
+        <div class="col-md-6 col-lg-4">
           <div class="card h-100">
             <img
               src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=400&h=250&q=80"
@@ -134,7 +134,7 @@ código na tela"
             </div>
           </div>
         </div>
-        <div class="col-md-4">
+        <div class="col-md-6 col-lg-4">
           <div class="card h-100">
             <img
               src="https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&w=400&h=250&q=80"
@@ -153,7 +153,7 @@ código na tela"
             </div>
           </div>
         </div>
-        <div class="col-md-4">
+        <div class="col-md-6 col-lg-4">
           <div class="card h-100">
             <img
               src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=400&h=250&q=80"
@@ -175,7 +175,7 @@ código na tela"
       </div>
       <!-- Linha 2: copie a linha acima e crie os cursos da tarefa abaixo -->
       <div class="row mb-4">
-        <div class="col-md-4">
+        <div class="col-md-6 col-lg-4">
           <div class="card h-100">
             <img
               src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&h=250&q=80"
@@ -194,7 +194,7 @@ código na tela"
             </div>
           </div>
         </div>
-        <div class="col-md-4">
+        <div class="col-md-6 col-lg-4">
           <div class="card h-100">
             <img
               src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=400&h=250&q=80"
@@ -212,7 +212,7 @@ código na tela"
             </div>
           </div>
         </div>
-        <div class="col-md-4">
+        <div class="col-md-6 col-lg-4">
           <div class="card h-100">
             <img
               src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=400&h=250&q=80"
@@ -235,9 +235,9 @@ código na tela"
 
     <!-- ETAPA 4: ALERTA DISPENSÁVEL -->
     <div class="container">
-      <div class="alert alert-success alert-dismissible fade show" role="alert">
-        <strong>Matrículas abertas!</strong> Garanta 20% de desconto na sua
-        primeira matrícula.
+      <div class="alert alert-warning alert-dismissible fade show" role="alert">
+        <strong>Últimas vagas!</strong> Garanta 20% de desconto na sua primeira
+        matrícula.
         <button
           type="button"
           class="btn-close"
@@ -257,6 +257,7 @@ código na tela"
               <th>Curso</th>
               <th>Dias e horário</th>
               <th>Duração</th>
+              <th>Vagas</th>
             </tr>
           </thead>
           <tbody>
@@ -265,24 +266,28 @@ código na tela"
               <td>HTML e CSS</td>
               <td>Seg e Qua, 19h às 21h</td>
               <td>2 meses</td>
+              <td><span class="badge bg-success">Abertas</span></td>
             </tr>
             <tr>
               <td>2</td>
               <td>JavaScript</td>
               <td>Ter e Qui, 19h às 21h</td>
               <td>3 meses</td>
+              <td><span class="badge bg-danger">Esgotadas</span></td>
             </tr>
             <tr>
               <td>3</td>
               <td>Python</td>
               <td>Sáb, 9h às 13h</td>
               <td>3 meses</td>
+              <td><span class="badge bg-success">Abertas</span></td>
             </tr>
             <tr>
               <td>4</td>
               <td>Java</td>
               <td>Sex, 19h às 22h</td>
               <td>4 meses</td>
+              <td><span class="badge bg-danger">Esgotadas</span></td>
             </tr>
           </tbody>
         </table>

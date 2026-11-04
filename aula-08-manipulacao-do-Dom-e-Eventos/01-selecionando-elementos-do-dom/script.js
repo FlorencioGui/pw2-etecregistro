@@ -1,5 +1,7 @@
 //SELECIONANDO UM ELEMENTO PELA TAG
 const p0 = window.document.getElementsByTagName("p")[0];
+// Lembrando que esse indice [0] é para selecionar o primeiro elemento da tag, caso tenha mais de um elemento 
+// com a mesma tag, podemos selecionar o segundo elemento com [1], terceiro com [2] e assim por diante.
 
 //ALTERANDO AS CARACTERÍSTICAS DO ELEMENTO
 p0.style.color = "red";
