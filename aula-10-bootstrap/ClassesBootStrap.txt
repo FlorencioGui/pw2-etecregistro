@@ -1,0 +1,190 @@
+Classes Bootstrap encontradas em aula-10-bootstrap
+
+Lista consolidada dos arquivos HTML das pastas AtividadeBootStrap,
+exemplo-de-pagina-com-bootstrap e exercicio-final-bootstrap, incluindo
+o trecho de tema em botão-tema.txt. Cada classe aparece uma única vez.
+O documento "Atividade - Pesquisa - Bootstrap.docx" também cita m-3 como
+exemplo, embora essa classe não apareça nos atributos class dos HTML.
+
+LAYOUT, GRID E POSICIONAMENTO
+
+- container: centraliza o conteúdo e aplica larguras máximas responsivas.
+- row: cria uma linha do grid e organiza colunas.
+- col-12: ocupa 12 de 12 colunas (largura total).
+- col-md-4: ocupa 4 de 12 colunas a partir do breakpoint md.
+- col-md-6: ocupa metade da linha a partir do breakpoint md.
+- col-lg-4: ocupa 4 de 12 colunas a partir do breakpoint lg.
+- d-block: define display: block.
+- d-flex: define display: flex para organizar elementos flexíveis.
+- d-md-block: define display: block a partir do breakpoint md.
+- d-none: oculta o elemento com display: none.
+- gap-2: aplica espaçamento entre itens de um contêiner flex/grid.
+- justify-content-center: centraliza os itens no eixo principal do flex.
+- position-absolute: posiciona o elemento de forma absoluta.
+- position-relative: posiciona o elemento de forma relativa.
+- top-0: posiciona o elemento junto ao início superior.
+- start-0: posiciona o elemento junto ao início horizontal (esquerda em LTR).
+- end-0: posiciona o elemento junto ao fim horizontal (direita em LTR).
+- w-100: define largura de 100%.
+- h-100: define altura de 100%.
+- mx-auto: aplica margens automáticas nos lados; normalmente centraliza.
+
+ESPAÇAMENTO
+
+- m-3: aplica margem em todos os lados com nível de espaçamento 3.
+- mb-1: aplica margem inferior nível 1.
+- mb-2: aplica margem inferior nível 2.
+- mb-3: aplica margem inferior nível 3.
+- mb-4: aplica margem inferior nível 4.
+- mb-5: aplica margem inferior nível 5.
+- mt-2: aplica margem superior nível 2.
+- mt-4: aplica margem superior nível 4.
+- mt-5: aplica margem superior nível 5.
+- ms-auto: aplica margem automática no início horizontal (esquerda em LTR).
+- my-4: aplica margem vertical (superior e inferior) nível 4.
+- my-5: aplica margem vertical (superior e inferior) nível 5.
+- pb-2: aplica preenchimento interno inferior nível 2.
+- py-4: aplica preenchimento interno vertical nível 4.
+
+TEXTO E CORES
+
+- text-center: centraliza o texto.
+- text-primary: aplica a cor de texto primária do tema.
+- text-secondary: aplica a cor de texto secundária do tema.
+- text-white: aplica a cor branca ao texto.
+- bg-primary: aplica a cor de fundo primária do tema.
+- bg-success: aplica a cor de fundo de sucesso.
+- bg-danger: aplica a cor de fundo de perigo/erro.
+- bg-dark: aplica a cor de fundo escura.
+- bg-light: aplica a cor de fundo clara.
+- bg-opacity-10: define 10% de opacidade para a cor de fundo.
+- bg-opacity-25: define 25% de opacidade para a cor de fundo.
+- bg-opacity-75: define 75% de opacidade para a cor de fundo.
+- border-bottom: adiciona uma borda inferior.
+
+BOTÕES E ESTADOS
+
+- btn: estilo-base de botão do Bootstrap.
+- btn-primary: botão com aparência primária.
+- btn-secondary: botão com aparência secundária.
+- btn-success: botão com aparência de sucesso.
+- btn-danger: botão com aparência de perigo/erro.
+- btn-outline-primary: botão primário com contorno e fundo transparente.
+- btn-close: botão compacto de fechar, normalmente exibido como um X.
+- active: indica o item atualmente ativo/selecionado, como link ou slide.
+
+CARTÕES, LISTAS E IMAGENS
+
+- card: cria o contêiner visual de um cartão.
+- card-body: área de conteúdo interno do cartão.
+- card-title: estilo para o título do cartão.
+- card-text: estilo para o texto do cartão.
+- card-img-top: imagem posicionada no topo do cartão.
+- img-thumbnail: exibe a imagem com borda e aparência de miniatura.
+- list-group: organiza elementos em uma lista estilizada.
+- list-group-item: estiliza cada item de uma list-group.
+
+ALERTAS E BADGES
+
+- alert: contêiner-base de mensagem de alerta.
+- alert-warning: alerta com aparência de aviso.
+- alert-info: alerta com aparência informativa.
+- alert-dismissible: permite dispensar o alerta, geralmente com botão de fechar.
+- badge: etiqueta compacta para destacar um status ou informação.
+- fade: aplica transição de opacidade ao aparecer/desaparecer.
+- show: indica que o componente está visível.
+
+NAVEGAÇÃO
+
+- navbar: contêiner-base da barra de navegação.
+- navbar-expand-lg: mantém a navbar expandida a partir do breakpoint lg.
+- navbar-light: variante de cores clara para a navbar.
+- navbar-brand: estilo para o nome ou marca da aplicação.
+- navbar-toggler: botão que abre/fecha a navegação recolhida.
+- navbar-toggler-icon: ícone visual do botão de expansão da navbar.
+- navbar-collapse: área de conteúdo da navbar que pode ser recolhida.
+- navbar-nav: lista de navegação dentro da navbar.
+- nav-item: item individual de navegação.
+- nav-link: estilo de link de navegação.
+- collapse: componente/estado que recolhe e expande conteúdo.
+
+CAROUSEL (SLIDES)
+
+- carousel: componente principal de apresentação de slides.
+- slide: habilita a transição animada entre slides.
+- carousel-inner: contêiner dos slides do carousel.
+- carousel-item: cada slide individual do carousel.
+- carousel-caption: área de legenda sobre o slide.
+- carousel-control-prev: controle para ir ao slide anterior.
+- carousel-control-prev-icon: ícone do controle de slide anterior.
+- carousel-control-next: controle para ir ao próximo slide.
+- carousel-control-next-icon: ícone do controle de próximo slide.
+
+FORMULÁRIOS
+
+- form-check: organiza e alinha controles do tipo checkbox/radio.
+- form-check-input: estilo para o input checkbox/radio.
+- form-check-label: estilo para o rótulo associado ao controle.
+- form-switch: apresenta um checkbox como chave liga/desliga.
+- form-label: estilo para rótulos de campos de formulário.
+- form-control: estilo para campos de texto e textarea.
+- form-select: estilo para um campo select.
+
+TABELAS
+
+- table: aplica o estilo-base do Bootstrap à tabela.
+- table-striped: adiciona listras alternadas às linhas.
+- table-hover: destaca a linha sob o cursor.
+- table-dark: aplica aparência escura à tabela ou seção da tabela.
+- table-responsive: permite rolagem horizontal da tabela em telas estreitas.
+
+MODAIS
+
+- modal: contêiner principal da janela modal.
+- modal-dialog: organiza a caixa de diálogo do modal.
+- modal-dialog-centered: centraliza verticalmente o diálogo do modal.
+- modal-content: contêiner do conteúdo visual do modal.
+- modal-header: cabeçalho do modal.
+- modal-title: título do modal.
+- modal-body: corpo/conteúdo principal do modal.
+- modal-footer: rodapé do modal, normalmente com ações.
+
+CLASSES IMPORTANTES ADICIONAIS (NAO ENCONTRADAS NOS ARQUIVOS)
+
+As classes abaixo são sugestões para ampliar o guia. Elas não foram
+encontradas nos atributos class dos arquivos HTML analisados.
+
+LAYOUT E GRID RESPONSIVO
+
+- container-fluid: contêiner que ocupa 100% da largura disponível.
+- col: coluna flexível que divide o espaço disponível na linha.
+- col-sm-6: ocupa metade da linha a partir do breakpoint sm.
+- col-xl-3: ocupa um quarto da linha a partir do breakpoint xl.
+- row-cols-1: define uma coluna por linha para os elementos filhos.
+- row-cols-md-3: define três colunas por linha a partir do breakpoint md.
+- g-3: define espaçamento entre colunas e linhas do grid.
+- gx-4: define o espaçamento horizontal entre colunas.
+- gy-3: define o espaçamento vertical entre linhas.
+
+ALINHAMENTO E EXIBICAO
+
+- align-items-center: centraliza os itens no eixo transversal de um contêiner flex.
+- justify-content-between: distribui os itens com espaço entre eles.
+- flex-column: organiza os itens flexíveis em uma coluna.
+- flex-wrap: permite que itens flexíveis quebrem para a linha seguinte.
+- d-grid: define display: grid, útil, por exemplo, para botões de largura total.
+
+IMAGENS, TEXTO E ACABAMENTO
+
+- img-fluid: torna a imagem responsiva, limitando-a à largura do contêiner.
+- fw-bold: aplica peso de fonte negrito.
+- fs-1: aplica um tamanho de fonte grande; os níveis fs-1 a fs-6 variam o tamanho.
+- rounded: arredonda os cantos do elemento.
+- shadow: aplica sombra ao elemento; shadow-sm e shadow-lg oferecem variações.
+- visually-hidden: oculta visualmente um conteúdo, mantendo-o acessível a leitores de tela.
+
+COMPONENTES E TABELAS
+
+- btn-lg: aumenta o tamanho de um botão.
+- alert-success: alerta com aparência de sucesso.
+- table-bordered: adiciona bordas à tabela e às suas células.
